@@ -15,12 +15,12 @@
     android:elevation="4dp"
     app:title="Les meves tasques"
     app:titleTextColor="@android:color/white"
-    android:layout_height="50dp" android:layout_width="300dp"/>
+    android:layout_height="50dp" android:layout_width="230dp"/>
 
 <com.google.android.material.chip.ChipGroup
     android:id="@+id/chipGroup"
 app:checkedChip="@id/chipTotes"
-app:singleSelection="true" android:layout_height="150dp" android:layout_width="300dp">
+app:singleSelection="true" android:layout_height="50dp" android:layout_width="400dp">
 
 <com.google.android.material.chip.Chip
     android:id="@+id/chipTotes"
