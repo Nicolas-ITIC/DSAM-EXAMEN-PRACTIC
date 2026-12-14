@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">Examen_DSAM</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_wifi">Wifi</string>
+    <string name="nav_send">Send</string>
 </resources>
